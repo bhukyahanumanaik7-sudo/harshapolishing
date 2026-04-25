@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="te">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Harsha Naik Marble Polishing</title>
+  <style>
+    :root{
+      --gold:#c79a3a;
+      --dark:#1b1b1b;
+      --muted:#f7f6f4;
+      --accent:#7b5e2a;
+      --glass: rgba(255,255,255,0.06);
+      font-family: 'Segoe UI', Roboto, Arial, sans-serif;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:linear-gradient(180deg,#faf8f5 0%, #f2efe9 100%);color:var(--dark);}
+    .container{max-width:1000px;margin:28px auto;padding:20px}
+    header{display:flex;align-items:center;gap:18px}
+    .logo{width:84px;height:84px;border-radius:12px;background:linear-gradient(135deg,var(--gold),#e6c874);display:flex;align-items:center;justify-content:center;font-weight:700;color:white;box-shadow:0 6px 18px rgba(183,142,52,0.18)}
+    .title h1{margin:0;font-size:22px;letter-spacing:0.2px}
+    .title p{margin:2px 0 0;color:#5b4b3a}
+
+    .hero{margin-top:18px;background:linear-gradient(180deg,rgba(199,154,58,0.06),rgba(199,154,58,0.02));padding:22px;border-radius:12px;display:flex;gap:18px;align-items:center}
+    .hero-left{flex:1}
+    .hero h2{margin:0 0 8px;font-size:20px}
+    .hero p{margin:0 0 12px;color:#514434}
+    .cta{display:inline-block;background:var(--gold);color:white;padding:10px 16px;border-radius:8px;text-decoration:none;font-weight:600;box-shadow:0 6px 18px rgba(199,154,58,0.22)}
+
+    .contact{background:var(--muted);padding:12px;border-radius:10px;display:flex;gap:12px;align-items:center}
+    .contact a{color:var(--accent);font-weight:700;text-decoration:none}
+
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:18px}
+    .card{background:white;padding:14px;border-radius:10px;box-shadow:0 6px 14px rgba(23,20,17,0.04)}
+    .card h3{margin:0 0 8px;color:#4b3e2b}
+    .card p{margin:0;color:#6b5b4a;font-size:14px}
+
+    .gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:14px}
+    .gallery img{width:100%;height:120px;object-fit:cover;border-radius:8px}
+
+    footer{margin-top:22px;padding:18px;border-radius:10px;background:linear-gradient(180deg,rgba(27,27,27,0.02),transparent);display:flex;justify-content:space-between;align-items:center}
+    footer small{color:#5b4b3a}
+
+    /* responsive */
+    @media (max-width:800px){
+      .grid{grid-template-columns:1fr}
+      .gallery{grid-template-columns:repeat(2,1fr)}
+      header{gap:12px}
+      .logo{width:64px;height:64px}
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="logo">HN</div>
+      <div class="title">
+        <h1>Harsha Naik Marble Polishing</h1>
+        <p>Hyderabad — Professional Marble Polishing & Restoration</p>
+      </div>
+    </header>
+
+    <section class="hero">
+      <div class="hero-left">
+        <h2>మీ మార్బుల్ ఫ్లోర్‌కి కొత్త లుక్ ఇవ్వండి</h2>
+        <p>Harsha Naik ఇక్కడున్నాడు — మేము మార్బుల్ పాళిష్, ఫ్లోర్ క్లీనింగ్, రిస్ట్రోరేషన్ సేవలలో అనుభవం కలిగిన ప్రొఫెషనల్స్. మాకున్న ప్రత్యేక సూక్తి: 100% సంతృప్తి గ్యారెంటీ.</p>
+        <a class="cta" href="tel:6303415748">ఇప్పుడే కాల్ చేయండి: 6303415748</a>
+      </div>
+      <div class="hero-right contact">
+        <div>
+          <strong>Contact</strong>
+          <div>📞 <a href="tel:6303415748">6303415748</a></div>
+          <div>📍 Hyderabad</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="grid" aria-label="services">
+      <div class="card">
+        <h3>Marble Polishing</h3>
+        <p>బైండ్ మరియు ప్రొఫెషనల్ ప్యాక్‌కి అనుగుణంగా మార్బుల్ పాళిషింగ్ — పొడవైన పరిమాణానికి శైలి మరియు బ్లింగ్.</p>
+      </div>
+      <div class="card">
+        <h3>Floor Cleaning</h3>
+        <p>గృహాలు మరియు బిజినెస్ ప్లేస్లకు సురక్షితమైన క్లీనింగ్ సర్వీస్ — stains మరియు marks తొలగించడం.</p>
+      </div>
+      <div class="card">
+        <h3>Restoration</h3>
+        <p>పాత మార్బుల్ పోరెపాట్లను పునరుద్ధరించి కొత్తలా చేయడం — బ్లండు, రిపేర్, ఫినిషింగ్.</p>
+      </div>
+    </section>
+
+    <section style="margin-top:18px">
+      <h3>Gallery</h3>
+      <div class="gallery">
+        <img src="https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder" alt="marble1">
+        <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder" alt="marble2">
+        <img src="https://images.unsplash.com/photo-1545259742-2b8e6b2a1f8f?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder" alt="marble3">
+        <img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder" alt="marble4">
+        <img src="https://images.unsplash.com/photo-1505691723518-36a9c8f7f0e3?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder" alt="marble5">
+        <img src="https://images.unsplash.com/photo-1519710164239-da123dc03ef4?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder" alt="marble6">
+      </div>
+    </section>
+
+    <footer>
+      <small>© "Harsha Naik Marble Polishing" — Hyderabad</small>
+      <div>
+        <small>Call: <a href="tel:6303415748">6303415748</a></small>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    // small enhancement: if user clicks call, show a quick alert on non-phones
+    document.addEventListener('DOMContentLoaded',()=>{
+      const c = document.querySelectorAll('a[href^="tel:"]');
+      c.forEach(el=>el.addEventListener('click',(e)=>{
+        if(!navigator.userAgent.match(/Mobi|Android|iPhone|iPad|iPod/i)){
+          // desktop - let the browser handle but show a small note
+          setTimeout(()=>alert('If your device can make calls, it will try to dial 6303415748. Otherwise, use your phone.'),300);
+        }
+      }));
+    });
+  </script>
+</body>
+</html>
